@@ -1,0 +1,31 @@
+.NavBar{
+    display: flex;
+    justify-content: space-around;
+    top: 0;
+    
+}
+nav ul{
+    display: flex;
+    justify-content: space-around;
+    gap: 40px;
+    margin-left: -200px;
+}
+nav ul li{
+    list-style: none;
+    font-weight: 500;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    cursor: pointer;
+    color: white;
+}
+nav ul li:hover{
+     border-bottom: 2.5px solid #D6EF0E;
+}
+.btn button{
+  margin-top: 10px;
+  background: #D6EF0E;
+  border-radius: 10px;
+  width: 145px; 
+  height: 40px;
+  color: white;
+  margin-right:-380px;
+}

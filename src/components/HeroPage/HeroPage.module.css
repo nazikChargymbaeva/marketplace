@@ -1,0 +1,233 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Tagesschrift&display=swap');
+.cons{
+  display: flex;
+  justify-content: space-between;
+}
+.art{
+    width: 450px;
+    margin-left: 110px;
+    color: white;
+}
+.art h2{
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 2.5rem;
+}
+.art h2 span{
+    color: #D6EF0E;
+}
+.art p{
+    font-size: 1.5rem;
+}
+.art  button{
+   width: 100px;
+    height: 40px;
+    color: white;
+    border-radius: 10px;
+    background-color: #D6EF0E;
+}
+.btns{display: flex;
+    gap: 150px;
+}
+.btns .btn{
+    background-color:#05032b;
+    border: none;
+}
+.comm ul {
+    display: flex;
+    justify-content: space-between;
+}
+.comm ul li {
+    list-style: none;
+}
+.comm ul li span{
+    color: #D6EF0E;
+    font-size: 2rem;
+}
+.comm p{
+     margin-top: 40px;
+     margin-left: -200px;
+}
+.comm ul li {
+    width: 100px;
+    border-right :1px solid #D6EF0E;
+}
+.cons img{
+    width: 350px;
+    height: 500px;
+    margin-left: 100px;
+    margin-top: 50px;
+}
+.amazing{
+    margin-top:600px;
+    margin-left: -1500px;
+}
+.text{
+    width: 300px;
+   margin-left: 50px;
+}
+.text h1{
+    color: white;
+}
+.text h1 span{
+   color: #D6EF0E;
+}
+.but{margin-top: -130px;
+    width: 100px;
+     margin-left: 200px;}
+.but button{
+   margin-left: 900px;
+   width: 100px;
+    height: 40px;
+    border-radius: 10px;
+    background-color: #D6EF0E;
+}
+.cards{
+   display: grid;
+   grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+   margin-top: 100px;
+   margin-right: 100px;
+}
+.card{
+    width: 250px;
+    height: 300px;
+    border: 2px solid;
+   border-radius: 20px;
+}
+.card img{
+    margin-top: 5px;
+    margin-left: 20px;
+    width: 200px;
+    height: 150px;
+    border-radius: 20px;
+}
+.card h1{
+    font-size: 20px;
+    text-align: center;
+    color: white;
+}
+.card h2{
+    font-size: 15px;
+    color: white;
+    text-align: center;
+}
+.create{
+    display: flex;
+    justify-content: space-around;
+}
+.place{
+    margin-top: 60px;
+    width: 400px;
+    color: white;
+    margin-right: 450px;
+}
+.place h1{
+    font-size: 2.5rem;
+}
+.place h1 span{
+    color: #D6EF0E;
+}
+.place p{
+    font-size: 1.2rem;
+}
+.btns_2{
+    width: 400px;
+    display: flex;
+    justify-content: space-around;
+    margin-right: 450px;
+}
+.btns_2 button{
+    width: 100px;
+    height: 40px;
+    border-radius: 10px;
+    background-color: #D6EF0E;
+    color: white;
+}
+ .btns_2 .btn_2{
+   background-color:#05032b;
+    border: none;
+}
+.pic{
+    width: 400px;
+    height: 400px;
+}
+.pic img{
+     margin-left: -200px;
+    width: 500px;
+}
+.artists{
+    margin-top: 150px;
+}
+.text2{
+    display: flex;
+    justify-content: space-around;
+}
+.text2 h1{
+    color: white;
+    width: 300px;
+    margin-left: -350px;
+}
+.text2 h1 span{
+    color: #D6EF0E;
+}
+.text2 button{
+    height: 50px;
+    width: 100px;
+    margin-top: 30px;
+    border-radius: 10px;
+    background-color: #D6EF0E;
+    color: white;
+    margin-right: -200px;
+}
+.pictures{
+    display: grid;
+}
+.pictures img{
+    width:500px;
+    height: 300px;
+    margin-left: -20px;
+}
+.pictures .pic2{
+   margin-left: 800px;
+   margin-top: -650px;
+   width: 400px;
+   height: 650px;
+}
+.con{
+    display: flex;
+    justify-content: space-around;
+    
+}
+.con img{
+    margin-left: -200px;
+}
+.text3{
+    margin-top: 200px;
+    width: 400px;
+}
+.text3 h1{
+ color: white;
+ font-size: 2.5rem;
+}
+.text3 h1 span{
+    color: #D6EF0E;
+}
+.text3 p{
+    font-size: 1.5rem;
+    color: white;
+}
+input{
+    width: 150px;
+    height: 30px;
+    text-align: center;
+    border-radius: 10px;
+}
+ .text3 button{
+     width: 150px;
+    height: 40px;
+    text-align: center;
+    background-color: #D6EF0E;
+    border-radius: 2px solid;
+    border-radius: 10px;
+ }
